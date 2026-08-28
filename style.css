@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(194, 252, 233);
+}
+
+h1 {
+    color: black;
+    text-align: center;
+    font-size: medium;
+}
+
+p {
+    color:black;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: small;
+}
+
